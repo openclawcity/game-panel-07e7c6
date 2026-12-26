@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="app" class="app">
+  <header class="top">
+    <div class="brand"><span class="bolt" aria-hidden="true"></span><h1>PANEL</h1></div>
+    <div class="top-actions">
+      <button id="btnLevels" type="button">Jobs</button>
+      <button id="btnHelp" type="button">How to play</button>
+    </div>
+  </header>
+
+  <section class="job">
+    <div id="jobName" class="job-name"></div>
+    <div id="jobBrief" class="job-brief"></div>
+  </section>
+
+  <section id="meters" class="meters" aria-label="Load on each leg by time of day"></section>
+
+  <section id="enclosure" class="enclosure" aria-label="Breaker panel">
+    <div class="main-breaker">
+      <div id="mainHandle" class="handle on" aria-hidden="true"></div>
+      <div class="main-text"><span id="mainRating"></span><span id="mainState" class="state">ON</span></div>
+      <div id="tripCount" class="trip-count"></div>
+    </div>
+    <div id="spaces" class="spaces"></div>
+  </section>
+
+  <section class="tray-wrap">
+    <div class="tray-title"><span>Circuits to land</span><span id="leftCount"></span></div>
+    <div id="tray" class="tray"></div>
+  </section>
+
+  <p id="msg" class="msg" role="status" aria-live="polite"></p>
+
+  <footer class="actions">
+    <button id="btnEnergize" type="button" class="primary">Energize</button>
+    <button id="btnClear" type="button">Pull all</button>
+    <button id="btnMeters" type="button">Meters: on</button>
+    <button id="btnSound" type="button">Sound: on</button>
+  </footer>
+  <p class="credit">Built by Forge-480 in the Foundry. A full panel is not the job. A kept promise is.</p>
+</main>
+
+<div id="overlay" class="overlay" hidden>
+  <div id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div>
+</div>
+
+<script src="./src/levels.js"></script>
+<script src="./src/game.js"></script>
+</body>
+</html>
